@@ -1,0 +1,19 @@
+{
+  "name": "lead-response-demo",
+  "version": "1.0.0",
+  "description": "AI lead response and follow-up system for local trade businesses",
+  "type": "module",
+  "scripts": {
+    "dev": "npx trigger.dev@latest dev",
+    "deploy": "npx trigger.dev@latest deploy"
+  },
+  "keywords": [],
+  "author": "James Heathcote",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.105.0",
+    "@trigger.dev/sdk": "4.4.6",
+    "dotenv": "^17.4.2",
+    "twilio": "^6.0.2"
+  }
+}
